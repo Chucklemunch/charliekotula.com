@@ -4,7 +4,7 @@
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1.15rem;
   line-height: 1.75;
-  color: #222;
+  color: #1e2a36;
   overflow-wrap: break-word;
 }
 
@@ -16,7 +16,8 @@
 .post-body h2,
 .post-body h3,
 .post-body h4 {
-  font-family: "Roboto", "Helvetica", "Arial", sans-serif;
+  font-family: "Fraunces", Georgia, serif;
+  color: #1f3a5f;
   line-height: 1.3;
   margin: 1.8em 0 0.6em;
 }
@@ -38,7 +39,7 @@
 }
 
 .post-body figcaption {
-  font-family: "Roboto", "Helvetica", "Arial", sans-serif;
+  font-family: "Inter", Helvetica, Arial, sans-serif;
   font-size: 0.85rem;
   color: #666;
   text-align: center;
@@ -123,4 +124,9 @@
 
 .post-body .footnote-content p {
   margin-bottom: 0.6em;
+}
+
+/* Keep footnote jump targets from hiding under the sticky toolbar. */
+.post-body [id] {
+  scroll-margin-top: 80px;
 }

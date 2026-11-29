@@ -10,6 +10,7 @@ import {
   Divider,
   Avatar,
   Button,
+  Link,
 } from "@mui/material";
 
 const highlights = [
@@ -63,15 +64,31 @@ const About: React.FC = () => {
               Why
             </Typography>
             <Typography variant="body1" sx={{ mb: 3, mr: 5 }}>
-              I'm motivated by truth and discovery, and by how we can wield technology
-              responsibly to build a better future.
+              I like bio, I like security, and I want to do good. What better problem
+              to work on than biosecurity, right?
             </Typography>
 
             <Typography variant="h5" fontWeight={600} sx={{ mb: 2, mr: 5 }}>
               How
             </Typography>
             <Typography variant="body1">
-              Playfully.
+              I'm actively looking for my next biosecurity adventure!
+              <br />
+              <br />
+              I've worked on biocapability benchmarks with{" "}
+              <Link href="https://securebio.org/" target="_blank" rel="noopener noreferrer">
+                SecureBio
+              </Link>{" "}
+              as an independent contractor and a fellow at the{" "}
+              <Link href="https://www.cbai.ai/" target="_blank" rel="noopener noreferrer">
+                Cambridge Boston Alignment Initiative
+              </Link>
+              . I'm eager to continue my work on benchmarks and explore work in
+              detection-focused computational biology.
+              <br />
+              <br />
+              If you'd like to collaborate, please{" "}
+              <Link href="mailto:charlie.kotula@gmail.com">reach out</Link>!
             </Typography>
           </Grid>
 
@@ -79,8 +96,9 @@ const About: React.FC = () => {
           <Grid item xs={12} md={5}>
             <Stack alignItems="center" spacing={3}>
               <Avatar
-                src='char_on_rocks_dk.png'
-                sx={{ width: 500, height: 500 }}
+                src="/char_headshot_hero.jpg"
+                alt="Charlie Kotula"
+                sx={{ width: "100%", maxWidth: 500, height: "auto", aspectRatio: "1 / 1" }}
               />
             </Stack>
           </Grid>
